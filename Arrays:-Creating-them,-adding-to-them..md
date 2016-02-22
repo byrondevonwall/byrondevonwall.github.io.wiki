@@ -24,7 +24,7 @@ Underneath is you will create a separately named function named something like `
    exampleArray.push(input)
 }`
 
-Once you have that function created, you can then call that function by inputting `addToExampleArray()` and putting the value you would like to add to the array inside the parentheses.  So, if you would like to add the string `"example5"` to 'exampleArray`, you would input:
+Once you have that function created, you can then call that function by inputting `addToExampleArray()` and putting the value you would like to add to the array inside the parentheses.  So, if you would like to add the string `"example5"` to `exampleArray`, you would input:
 `addToExampleArray("example5")`
 At which point, the value of `exampleArray` would change from `["example1", "example2", "example3", "example4"]` to `["example1", "example2", "example3", "example4", "example5"]`.
 
