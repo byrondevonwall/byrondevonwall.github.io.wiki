@@ -20,9 +20,8 @@ Adding values to an array when you create it is helpful, but not always optimal.
 `var exampleArray = ["example1", "example2", "example3", "example4"]`
 Underneath is you will create a separately named function named something like `addToMyArray`.  To do this, you will first declare a new function by inputting `function`, then inputting the desired name of the function `function addToExampleArray`, then entering the type of value you are expecting in parentheses after the name `function addToExampleArray(input)`, then adding a set of curly braces after the parentheses `function addToExampleArray(input){}`, then inside those curly braces declare the array you want to add to (`exampleArray` in this case) and then input `.push(input)`.  Your final function should look like this:
 
-`function addToExampleArray(input){
-   exampleArray.push(input)
-}`
+    function addToExampleArray(input){
+     exampleArray.push(input)}
 
 Once you have that function created, you can then call that function by inputting `addToExampleArray()` and putting the value you would like to add to the array inside the parentheses.  So, if you would like to add the string `"example5"` to `exampleArray`, you would input:
 `addToExampleArray("example5")`
@@ -41,9 +40,9 @@ Add to an Array:
 
 Create a function to add to the array:  
 
-`function addToExampleArray(input){
-   exampleArray.push(input)
-}`  
+    function addToExampleArray(input){
+    exampleArray.push(input)
+    }
 
 Use the function you've created to add to your array:  
 
